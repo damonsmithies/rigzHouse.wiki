@@ -1,0 +1,1 @@
+# Breakdown of configurable items in types.xml
